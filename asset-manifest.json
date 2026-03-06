@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/WebiX/static/css/main.702c2c69.css",
+    "main.js": "/WebiX/static/js/main.eea36c8d.js",
+    "static/js/453.1f3d0bf5.chunk.js": "/WebiX/static/js/453.1f3d0bf5.chunk.js",
+    "index.html": "/WebiX/index.html",
+    "main.702c2c69.css.map": "/WebiX/static/css/main.702c2c69.css.map",
+    "main.eea36c8d.js.map": "/WebiX/static/js/main.eea36c8d.js.map",
+    "453.1f3d0bf5.chunk.js.map": "/WebiX/static/js/453.1f3d0bf5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.702c2c69.css",
+    "static/js/main.eea36c8d.js"
+  ]
+}
